@@ -1,3 +1,5 @@
+== Content of the data file ==
+
 The data is exported to text files, named after the video files. The text files have 19 columns, where the first column displays time, the contents of the next 9 columns are data with an applied median filter, and the last nine columns are unfiltered data. 
 
 Column 1: '''Time stamp''' 
