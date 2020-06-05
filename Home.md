@@ -1,6 +1,6 @@
 The standalone application [VideoAnalysis](http://www.fourms.uio.no/software/VideoAnalysis/) allows for simple analysis on a set of video files. The application runs on both Windows and OSX computers and it should be able to analyze all video files that can be played on the computer.
 
-![](videoanalysis-v2-screenshot.png)
+![](figures/videoanalysis-v2-screenshot.png)
 
 
 ## Open a video file
