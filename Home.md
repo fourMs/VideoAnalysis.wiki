@@ -1,23 +1,9 @@
-The standalone application [VideoAnalysis](http://www.fourms.uio.no/software/VideoAnalysis/) allows for simple analysis on a set of video files. The application runs on both Windows and OSX computers and should be able to analyze all video files that can be played on the computer.
+The standalone application [VideoAnalysis](http://www.fourms.uio.no/software/VideoAnalysis/) allows for simple analysis on a set of video files. The application runs on both Windows and OSX computers and it should be able to analyze all video files that can be played on the computer.
 
-## Usage
-
-* Open the application by double clicking the application (OSX) or the exe-file (Windows).
-* Drag and drop a file or folder with video files in the application window.
-* Modify the settings (if you wish).
-* Click "Export" to start the analysis.
-* The result of the analysis is written to the same folder as the location of the video files.
-
-![VideoAnalysis main window](https://github.com/fourMs/VideoAnalysis/blob/master/documentation/figures/VideoAnalysis-main-window.png)
-![Preview window](https://github.com/fourMs/VideoAnalysis/blob/master/documentation/figures/VideoAnalysis-preview.png)
-
-![](figures/ritmo.png)
-
-# Get started with VideoAnalysis!
 
 ## Open a video file
 
-The simplest way to open a video file is to drag and drop it anywhere on the interface.
+There are three ways of loading video files into VideoAnalysis. The simplest way is probably to just drag and drop it anywhere on the interface.
 
 ![](figures/01_open_file_dragdrop.gif)
 
@@ -25,15 +11,14 @@ You can also open a video file by clicking on the **File** button on the **Add V
 
 ![](figures/01_open_file_UI.gif)
 
-Alternatively you can open a video file by selecting _File \> Open
-file\..._ from the menu.
+Alternatively you can open a video file by selecting _File \> Open file\..._ from the menu.
 
 ![](figures/01_open_file_menu.png)
 
+
 ## Open a folder of video files
 
-You can also work with an entire folder of video files. Again, the
-easiest way open a folder is to drag and drop it on the interface. After the folder has been loaded, you can see its contents as items in a dropdown list.
+One of the unique things of VideoAnalysis is that it also allows for batch processing a large number of files. This is particularly useful if you have a lot of recordings to analyse. This can be done by loading an entire folder of video files. Again, the easiest way open a folder is to drag and drop it on the interface. After the folder has been loaded, you can see its contents as items in a dropdown list.
 
 ![](figures/02_open_folder_dragdrop.gif)
 
@@ -41,24 +26,22 @@ You can also load a folder by clicking on the **Folder** button on the **Add Vid
 
 ![](figures/02_open_folder_UI.gif)
 
-Alternatively you can open a folder by selecting _File \> Open
-folder\..._ from the menu.
+Alternatively you can open a folder by selecting _File \> Open folder\..._ from the menu.
 
 ![](figures/02_open_folder_menu.png)
 
+
 ## Source Display
+
+After loading one (or more) files, you will get up a preview of the video in the **Source display**.
 
 ![](figures/SourceDisplay.png)
 
-Within the **Source Display** you can find a little preview of the
-loaded video. You can toggle playback either by clicking on the Play
-icon, or by pressing the Space bar. Below the Play icon you can find two yellow arrows, which you can use to nudge the playback one frame forward or back. You can also do this by pressing `Shift + Left` arrow or `Shift + Right` arrow on your keyboard. Next to the Play icon you can see the **Timeline**. This can be used to quickly skim through the video, and more importantly to select the trimming points of the analysis (see below).
+You can toggle playback either by clicking on the Play icon, or by pressing the `Space bar`.
 
-## Colors
+Below the Play icon you can find two yellow arrows, which you can use to nudge the playback one frame forward or back. You can also do this by pressing `Shift + Left` arrow or `Shift + Right` arrow on your keyboard.
 
-![](figures/Color.png)
-
-To change the color space of your source video you have two options in VideoAnalysis. To invert colors, go to _Color_ in the menu and check _Invert colors_. You can also convert the video to greyscale by checking _Color \> Greyscale_. Note that these two options are independent from each other, so you can check either or both.
+Next to the Play icon you can see the **Timeline**. This can be used to quickly skim through the video, and more importantly to select the trimming points of the analysis (see below).
 
 ## Trimming
 
@@ -84,6 +67,14 @@ To crop the source video here is what you should do:
     rectangle with the number boxes.
 
 ![](figures/03_cropping.gif)
+
+
+## Colors
+
+![](figures/Color.png)
+
+To change the color space of your source video you have two options in VideoAnalysis. To invert colors, go to _Color_ in the menu and check _Invert colors_. You can also convert the video to greyscale by checking _Color \> Greyscale_. Note that these two options are independent from each other, so you can check either or both.
+
 
 ## The Display window
 
