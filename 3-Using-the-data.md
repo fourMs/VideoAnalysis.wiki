@@ -31,6 +31,9 @@ The data is exported to text files, named after the video files. The text files 
 
 - Columns 11-19: unfiltered equivalents of columns 2 through 10.
 
+It is important to understand that the centroid and area of motion are not the same as the centroid and are of the body, as illustrated here:
+
+![](centroid-of-motion_640.jpg)
 
 
 ## Quantity of Motion
