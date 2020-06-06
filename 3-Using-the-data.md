@@ -1,3 +1,6 @@
+VideoAnalysis generates a lot of different files: various types of videos, images and data files. Here we look more into the generated data file, what these data mean and how you can work with them.
+
+
 ## Content of the data file
 
 The data is exported to text files, named after the video files. The text files have 19 columns, where the first column displays time, the contents of the next 9 columns are data with an applied median filter, and the last nine columns are unfiltered data.
@@ -29,7 +32,57 @@ The data is exported to text files, named after the video files. The text files 
 - Columns 11-19: unfiltered equivalents of columns 2 through 10.
 
 
+
+## Quantity of Motion
+
+If you look at the content of dance.csv, it contains numbers like this:
+
+    1.2162e+05,259.1,223.2
+    97576,256.26,210.92
+    88415,250.04,214.91
+    76769,249.61,221.22
+    81350,242.81,218.21
+    77598,239.7,208.27
+    70974,256.93,219.15
+
+Here the first column contains the *quantity of motion* (QoM), which is the sum of active pixels in the image. The two next columns include the x and y values for the *centroid of motion*. The exported plot dance_motion_com_qom.eps gives you an idea of how the data looks like. The data are also available for further calculation and plotting (as we will get back to later).
+
+The broad field of *computer vision* is concerned with extracting useful information from video recordings.  Some basic motion features that are commonly used in music research are derived directly from the motion image. Since the motion image only shows pixels that have changed between the two last frames in a video sequence, the sum of the values of all these individual pixels will give an estimate of the *quantity of motion* (QoM). Calculating the QoM for each frame will give a numeric series that can be plotted and used as an indicator of the activity
+
+![A plot of the quantity of motion for a 5-minute long dance sequence. The grey line is a plot of the tracked data, and the black line is a filtered version of the same data set.](figures/quantity-of-motion_640.jpg)
+
+The *centroid of motion* (CoM) and *area of motion* (AoM) are other basic features that can easily be extracted from a motion image, and the differences between them are illustrated in Figure \[fig:37-com\]. The CoM and AoM features can be used to illustrate *where* in an image the motion occurs as well the spatial displacement of motion over time.
+
+![Illustrations of the area and centroid of body and motion.](figures/centroid-of-motion_640.jpg)
+
+
+
 # Plotting
+
+
+## LibreOffice
+
+* Open LibreOffice and select Spreadsheet
+* The text files exported from VideoAnalysis use the English-language convention of using the dot (.) as decimal separator. This may cause problems on Norwegian (and other non-English systems), where comma (,) is often used as decimal separator. To circumvent this go to Options -> Language and choose English as "locale setting". (On OSX you find Options under LibreOffice, while it is under Tools on Windows).
+* Open file (File -> Open)
+* Remember to choose file type "Text CSV"
+* Choose delimiter "Space" and then click on Finish.
+
+<gallery>
+Image:LibreOffice-csv-language.png|Select English language
+Image:LibreOffice-csv-open.png|Select Text CSV
+Image:LibreOffice-csv-delimiter.png|Choose "Space" as delimiter
+Image:LibreOffice-csv-values.png|Successful import
+</gallery>
+
+Plotting in LibreOffice is as easy as in Excel. Start by selecting the row(s) you want to plot, and then click on the Chart button (or use the menu). Then select the type of plot you want to create.
+
+<gallery>
+Image:LibreOffice-chart.png|Chart button
+Image:LibreOffice-line-plot.png|Line plot
+Image:LibreOffice-XY-plot.png|XY plot
+</gallery>
+
 
 ## MS Excel
 
@@ -56,29 +109,6 @@ Image:Position.png|XY plot of position
 
 For more info about plotting you can refer to Excel's help file, or take a look at one of many [http://atom.physics.calpoly.edu/Excel/excel.html online tutorials].
 
-## OpenOffice
-
-* Open OpenOffice and select Spreadsheet
-* The text files exported from VideoAnalysis use the English-language convention of using the dot (.) as decimal separator. This may cause problems on Norwegian (and other non-English systems), where comma (,) is often used as decimal separator. To circumvent this go to Options -> Language and choose English as "locale setting". (On OSX you find Options under OpenOffice, while it is under Tools on Windows).
-* Open file (File -> Open)
-* Remember to choose file type "Text CSV"
-* Choose delimiter "Space" and then click on Finish.
-
-<gallery>
-Image:OpenOffice-csv-language.png|Select English language
-Image:OpenOffice-csv-open.png|Select Text CSV
-Image:OpenOffice-csv-delimiter.png|Choose "Space" as delimiter
-Image:OpenOffice-csv-values.png|Successful import
-</gallery>
-
-Plotting in OpenOffice is as easy as in Excel. Start by selecting the row(s) you want to plot, and then click on the Chart button (or use the menu). Then select the type of plot you want to create.
-
-<gallery>
-Image:OpenOffice-chart.png|Chart button
-Image:OpenOffice-line-plot.png|Line plot
-Image:OpenOffice-XY-plot.png|XY plot
-</gallery>
-
 
 ## Matlab
 
@@ -87,4 +117,4 @@ Matlab is an advanced tool for plotting scientific data, but it also has a steep
 
 ## Python
 
-Python is very versatile programming language, with lots of tools for data manipulation and visualization. You can use the data generated from VideoAnalysis there, but it is probably better to use the [Musical Gestures Toolbox for Python](https://www.uio.no/ritmo/english/research/labs/fourms/downloads/software/musicalgesturestoolbox/mgt-python/index.html) instead. 
+Python is very versatile programming language, with lots of tools for data manipulation and visualization. You can use the data generated from VideoAnalysis there, but it is probably better to use the [Musical Gestures Toolbox for Python](https://www.uio.no/ritmo/english/research/labs/fourms/downloads/software/musicalgesturestoolbox/mgt-python/index.html) instead.
