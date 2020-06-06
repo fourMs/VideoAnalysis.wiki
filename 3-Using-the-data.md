@@ -31,10 +31,6 @@ The data is exported to text files, named after the video files. The text files 
 
 - Columns 11-19: unfiltered equivalents of columns 2 through 10.
 
-It is important to understand that the centroid and area of motion are not the same as the centroid and are of the body, as illustrated here:
-
-![](figures/centroid-of-motion_640.jpg)
-
 
 ## Quantity of Motion
 
@@ -54,7 +50,7 @@ The broad field of *computer vision* is concerned with extracting useful informa
 
 ![A plot of the quantity of motion for a 5-minute long dance sequence. The grey line is a plot of the tracked data, and the black line is a filtered version of the same data set.](figures/quantity-of-motion_640.jpg)
 
-The *centroid of motion* (CoM) and *area of motion* (AoM) are other basic features that can easily be extracted from a motion image, and the differences between them are illustrated in Figure \[fig:37-com\]. The CoM and AoM features can be used to illustrate *where* in an image the motion occurs as well the spatial displacement of motion over time.
+The *centroid of motion* (CoM) and *area of motion* (AoM) are other basic features that can easily be extracted from a motion image, and the differences between them are illustrated below. The CoM and AoM features can be used to illustrate *where* in an image the motion occurs as well the spatial displacement of motion over time.
 
 ![Illustrations of the area and centroid of body and motion.](figures/centroid-of-motion_640.jpg)
 
