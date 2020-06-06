@@ -16,7 +16,7 @@ The important thing to understand here, is that a digital video file can be seen
 
 This is a typical file dialog with information about a file:
 
-![Video file information](fig/video_info_320.png)
+![Video file information](figures/video_info_320.png)
 
 Here we can see the dimensions (640 pixels wide, 480 pixels tall) and framerate (30 frames per second).
 
@@ -33,7 +33,7 @@ When dealing with video files in Matlab, we have found that the good old .AVI co
 
 As this figure illustrates, a video file is just a series of matrices with numbers:
 
-![A video file is just a collection of numbers](fig/digital-video.png)
+![A video file is just a collection of numbers](figures/digital-video.png)
 
 In a normal video file, each pixel is stored with a number between 0 and 255, where 0 means black and 255 means white. Colour files have four planes, while greyscale images only need one plane.
 
