@@ -81,7 +81,7 @@ While motiongrams are good for getting a general sense of the spatiotemporal dis
 
 If the motion is evenly distributed in the image, the motion average image may not contain much information. But if a person has been standing still in one spot, it will show up very clearly. Such an *average image* may also be useful in combination with the motion average image.
 
-![Average image](average-image.png)
+![Average image](figures/average-image.png)
 
 
 ## Motion history video
