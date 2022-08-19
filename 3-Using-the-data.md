@@ -15,7 +15,7 @@ VideoAnalysis generates a lot of different files: various types of videos, image
 
 ## Data structure
 
-- time			= Time code from video file. This is the [http://developer.apple.com/library/mac/#documentation/QuickTime/RM/MovieBasics/MTEditing/I-Chapter/9TimecodeMediaHandle.html#//apple_ref/doc/uid/TP40000908-TimecodeMediaHandlerFunctions-SW1](QuickTime timecode), which is a frame-independent timecode. Each row in the text file contains data for a single video frame.
+- time			= Time code from video file. This is the [QuickTime timecode](https://developer.apple.com/library/archive/documentation/QuickTime/RM/MovieBasics/MTEditing/I-Chapter/9TimecodeMediaHandle.html#//apple_ref/doc/uid/TP40000908-TimecodeMediaHandlerFunctions-SW1), which is a frame-independent timecode. Each row in the text file contains data for a single video frame.
 - time_s		= Time in seconds, calculated from QuickTime time code
 - QoM 			= Quantity of motion (sum of pixels in motion image)
 - HoM			= Height of motion (distance between lowest and highest pixel)
